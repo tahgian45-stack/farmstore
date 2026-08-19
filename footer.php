@@ -1,0 +1,1 @@
+</main><footer><div><b>FarmStore</b><p>Connecting farmers and buyers.</p></div><div><b>Farmers</b><p>Simple listing, offers and sales.</p></div><div><b>Buyers</b><p>Search, order, pay and arrange delivery.</p></div></footer></body></html>
